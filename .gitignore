@@ -1,0 +1,23 @@
+# Environnement Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Clé API (NE JAMAIS committer !)
+.env
+
+# Résultats générés (regénérables, pas besoin de les versionner)
+outputs/*.json
+outputs/*.csv
+
+# PDFs des articles (souvent sous droits d'auteur — à ne pas publier)
+papers/*.pdf
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
